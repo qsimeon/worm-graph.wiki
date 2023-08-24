@@ -12,8 +12,6 @@ Dive deep into our well-organized sections to discover (still in development):
 
 - Tutorials: Step-by-step guides to get you started.
 - Documentation: Detailed insights into our methodologies and techniques.
-- Research Papers: Access our published works and ongoing research topics.
-- Community Corner: Engage with fellow enthusiasts, ask questions, and share your insights.
 
 💡 Join the Conversation
 We believe in the power of collaboration. If you have ideas, questions, or feedback, don't hesitate to reach out. The Worm-graph project thrives on community input!
