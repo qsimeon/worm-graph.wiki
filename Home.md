@@ -15,7 +15,8 @@ Dive deep into our well-organized sections to discover (still in development):
 - Tutorials: Step-by-step guides to get you started to use our platform.
 - Documentation: Detailed insights into our methodologies and techniques.
 
-💡 Join the Conversation
+## 💡 Join the Conversation
+
 We believe in the power of collaboration. If you have ideas, questions, or feedback, don't hesitate to reach out. The Worm-graph project thrives on community input!
 
 Thank you for visiting, and we hope you find this wiki to be a valuable companion in your Worm-graph journey. Together, let's push the boundaries of knowledge and make groundbreaking discoveries!
