@@ -21,6 +21,4 @@ We believe in the power of collaboration. If you have ideas, questions, or feedb
 
 Thank you for visiting, and we hope you find this wiki to be a valuable companion in your Worm-graph journey. Together, let's push the boundaries of knowledge and make groundbreaking discoveries!
 
-Warm regards,
-
-The `worm-graph` Project Team
+Warm regards,<br>The `worm-graph` Project Team
