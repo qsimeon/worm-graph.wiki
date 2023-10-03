@@ -10,7 +10,7 @@ This project aims to model neural activity of the whole nervous system in the sm
 
 ## 📘 Navigate Our Wiki
 
-Dive deep into our well-organized sections to discover (still in development):
+Dive deep into our well-organized sections to discover (**under development**):
 
 - Tutorials: Step-by-step guides to get you started to use our platform.
 - Documentation: Detailed insights into our methodologies and techniques.
