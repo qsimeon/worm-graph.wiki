@@ -1,11 +1,7 @@
-Find examples of using our computational platform in this section!
-
-# Pipeline Structure
-
-## Overview
+# Overview
 The pipeline is designed to be modular, adaptable to various use cases, and geared to handle multiple experimental trials, utilizing the Hydra Library from Meta.
 
-## Configuration Management
+# Configuration Management
 Modify the configuration files (`*.yaml`) inside the "configs" folder to configure the pipeline. It contains three crucial components:
 
 1. **submodule folder:** Holds the configuration files for each individual submodule.
@@ -16,10 +12,10 @@ The only changes allowed in `pipeline.yaml` configuration file are:
 - When using the pipeline locally, change `defaults.override hydra/launcher` to `submitit_local` and delete the `launcher` configuration inside `hydra`.
 - When using the pipeline in a computational cluster, change `defaults.override hydra/launcher` to `submitit_cluster` and keep the `launcher` configuration inside `hydra`.
 
-### Logs Folder
+## Logs Folder
 A new folder, named using the `yyyy_MM_dd_HH_mm_ss` format, will be created inside `logs/hydra` during each pipeline run, storing all submodules relevant information for future analysis.
 
-### Submodule vs Experiment Configuration File
+## Submodule vs Experiment Configuration File
 - **Submodule Configuration File:** Manages a single, independent submodule configuration.
 - **Experiment Configuration File:** Specifies configurations for a set of submodules, and can launch multiple values for various configuration parameters.
 
