@@ -1,13 +1,11 @@
-# Tutorials 
-
 Find examples of using our computational platform in this section!
 
-## Pipeline Structure
+# Pipeline Structure
 
-### Overview
+## Overview
 The pipeline is designed to be modular, adaptable to various use cases, and geared to handle multiple experimental trials, utilizing the Hydra Library from Meta.
 
-### Configuration Management
+## Configuration Management
 Modify the configuration files (`*.yaml`) inside the "configs" folder to configure the pipeline. It contains three crucial components:
 
 1. **submodule folder:** Holds the configuration files for each individual submodule.
@@ -18,16 +16,16 @@ The only changes allowed in `pipeline.yaml` configuration file are:
 - When using the pipeline locally, change `defaults.override hydra/launcher` to `submitit_local` and delete the `launcher` configuration inside `hydra`.
 - When using the pipeline in a computational cluster, change `defaults.override hydra/launcher` to `submitit_cluster` and keep the `launcher` configuration inside `hydra`.
 
-#### Logs Folder
+### Logs Folder
 A new folder, named using the `yyyy_MM_dd_HH_mm_ss` format, will be created inside `logs/hydra` during each pipeline run, storing all submodules relevant information for future analysis.
 
-#### Submodule vs Experiment Configuration File
+### Submodule vs Experiment Configuration File
 - **Submodule Configuration File:** Manages a single, independent submodule configuration.
 - **Experiment Configuration File:** Specifies configurations for a set of submodules, and can launch multiple values for various configuration parameters.
 
-## Running the Pipeline
+# Running the Pipeline
 
-### Running a Single Submodule
+## Running a Single Submodule
 1. Navigate to `configs/submodule/your_submodule` and adjust parameters as you desire.
 2. Execute in your terminal `python main.py +submodule=your_submodule`.
 
@@ -36,7 +34,7 @@ _Example:_
 python main.py +submodule=model
 ```
 
-### Running a Set of Submodules
+## Running a Set of Submodules
 1. Navigate to `configs/submodule` and modify submodule files you want to use.
 2. Execute in your terminal `python main.py +submodule=[submodule1,submodule2,…]`.
 
@@ -47,9 +45,9 @@ _Example:_
 python main.py +submodule=[dataset,model,train,visualize]
 ```
 
-## Running an Experiment
+# Running an Experiment
 
-### Basic Experiment Template
+## Basic Experiment Template
 
 ```yaml
 # @package _global_
@@ -88,7 +86,7 @@ _Example:_ Suppose you have filled this template inside `my_experiment.yaml`
 python main.py +experiment=my_experiment
 ```
 
-### Testing Multiple Parameters
+## Testing Multiple Parameters
 
 You can test various parameter values in a single experiment run with Hydra's power by adding the `sweeper` property to the `hydra` header:
 
