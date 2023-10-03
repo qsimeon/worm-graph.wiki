@@ -94,4 +94,4 @@ hydra:
         submodule.dataset.num_named_neurons: 10, 20, 30
         submodule.model.type: NetworkLSTM, NeuralTransformer
 ```
-In this example, Hydra will launch the experiment six times, scanning all possible combinations of the specified model types and named neurons in the datasets while maintaining other parameters constant.
+In this example, Hydra will launch the experiment six times, scanning all possible combinations of the specified model types and number of named neurons in the datasets while maintaining other parameters constant.
