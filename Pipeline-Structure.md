@@ -12,7 +12,7 @@ The only changes allowed in `pipeline.yaml` configuration file are:
 - When using the pipeline locally, change `defaults.override hydra/launcher` to `submitit_local` and delete the `launcher` configuration inside `hydra`.
 - When using the pipeline in a computational cluster, change `defaults.override hydra/launcher` to `submitit_cluster` and keep the `launcher` configuration inside `hydra`.
 
-## Logs Folder and structure
+## Logs Folder and Structure
 During each pipeline run, a new folder will be generated inside `logs/hydra`. This folder will be named following the `yyyy_MM_dd_HH_mm_ss` format and will store vital information from all relevant submodules for subsequent analysis.
 
 Inside each experiment folder, there are up to four potential subfolders: `analysis`, `dataset`, `prediction`, and `train`. These correspond to the respective submodules present in your pipeline. Additionally, there's a `main.log` file detailing the log of the run, and a `pipeline_info.yaml` file. This YAML file, saved upon the successful execution of the pipeline, encapsulates the configurations of all submodules used in the experiment.
