@@ -12,8 +12,26 @@ The only changes allowed in `pipeline.yaml` configuration file are:
 - When using the pipeline locally, change `defaults.override hydra/launcher` to `submitit_local` and delete the `launcher` configuration inside `hydra`.
 - When using the pipeline in a computational cluster, change `defaults.override hydra/launcher` to `submitit_cluster` and keep the `launcher` configuration inside `hydra`.
 
-## Logs Folder
-A new folder, named using the `yyyy_MM_dd_HH_mm_ss` format, will be created inside `logs/hydra` during each pipeline run, storing all submodules relevant information for future analysis.
+## Logs Folder and structure
+During each pipeline run, a new folder will be generated inside `logs/hydra`. This folder will be named following the `yyyy_MM_dd_HH_mm_ss` format and will store vital information from all relevant submodules for subsequent analysis.
+
+Inside each experiment folder, there are up to four potential subfolders: `analysis`, `dataset`, `prediction`, and `train`. These correspond to the respective submodules present in your pipeline. Additionally, there's a `main.log` file detailing the log of the run, and a `pipeline_info.yaml` file. This YAML file, saved upon the successful execution of the pipeline, encapsulates the configurations of all submodules used in the experiment.
+
+Here's a breakdown of what you might find within these folders:
+
+* _Analysis folder_:
+  * `validation_loss_per_dataset.csv`: This file holds the validation loss values for individual experimental datasets, the corresponding baseline, and the count of worms in the dataset.
+
+* _Dataset folder_:
+  * `train_dataset_info.csv` and `validation_dataset_info.csv`: These files contain details about the worms used for training and validation. They provide the worm dataset name, its original and combined indices (when single or multiple datasets are loaded), named neurons, count of named neurons, etc. If `save_datasets` is activated, you'll also find the respective datasets saved here.
+
+* _Prediction folder_:
+  * The predictions are categorized by dataset type (train or validation), experimental dataset, and worm specifics. All predictions are housed in the `predictions.csv` file.
+
+* _Train folder_:
+  * This is where model checkpoints and training metrics are stored. The `train_metrics.csv` file in particular contains information on train/validation loss and baselines, along with their computation times.
+
+Although there isn't a dedicated `visualization` folder, when the visualization submodule is executed, it generates graphics and stores them within the pertinent submodule folders. For instance, neuron predictions would be located at `predictions/dataset_type/experimental_dataset/wormID/neurons/your_neuron.png`, and learning curves can be found under `train/learning_curves.png`, and so on.
 
 ## Submodule vs Experiment Configuration File
 - **Submodule Configuration File:** Manages a single, independent submodule configuration.
